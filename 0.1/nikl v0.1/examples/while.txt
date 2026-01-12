@@ -1,0 +1,5 @@
+init num = 0|
+
+while|
+> init num -= 1|
+> termout num|

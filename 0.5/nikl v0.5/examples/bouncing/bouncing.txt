@@ -1,0 +1,57 @@
+init x = 0|init y = 0|init c = 'N'|init incX = 1|init incY = 1|
+init w = 25|init h = 10|init air = '.'|init fps = 0.2|
+
+initf draw(x,y,c,w,h,air)|
+>> init pointerX = 0|
+>> init pointerY = 0|
+>> while|
+>> >> if pointerX!=w|
+>> >> >> if pointerX==x|
+>> >> >> >> if pointerY==y|
+>> >> >> >> >> termout c,end=''|
+>> >> >> if pointerX!=x|
+>> >> >> >> if pointerY!=y|
+>> >> >> >> >> termout air,end=''|
+>> >> >> init pointerX += 1|
+>> >> if pointerX==w|
+>> >> >> termout|
+>> >> >> init pointerX = 0|
+>> >> >> init pointerY += 1|
+>> >> if pointerY==h|
+>> >> >> out|
+>> termout x|>> termout y|
+
+initf colls(x,y,c,w,h,air,incX,incY)|
+>> while|
+>> >> if x<0|
+>> >> >> init incX=1|
+>> >> >> out|
+>> >> if x>w|
+>> >> >> init incX=0|
+>> >> >> out|
+>> >> if y<0|
+>> >> >> init incY=1|
+>> >> >> out|
+>> >> if y>h|
+>> >> >> init incY=0|
+>> >> >> out|
+>> >> out|
+>> while|
+>> >> if incX==0|
+>> >> >> init x += 1|
+>> >> >> out|
+>> >> if incX==1|
+>> >> >> init x -= 1|
+>> >> >> out|
+>> >> if incY==0|
+>> >> >> init y += 1|
+>> >> >> out|
+>> >> if incY==1|
+>> >> >> init y -= 1|
+>> >> >> out|
+
+while|
+>> cls|
+>> init colls(x,y,c,w,h,air,incX,incY)|
+>> init draw(x,y,c,w,h,air)|
+>> delay fps|

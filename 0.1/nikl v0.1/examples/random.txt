@@ -1,0 +1,5 @@
+init array = [3, 5, 1, 7]|
+init choice = mra array|
+
+termout choice|
+termout mri 69,420|

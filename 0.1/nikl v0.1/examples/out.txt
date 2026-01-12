@@ -1,0 +1,6 @@
+init bruh = 0|
+
+while|
+> init bruh += 1|
+> if bruh == 10|
+> > out|

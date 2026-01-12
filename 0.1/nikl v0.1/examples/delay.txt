@@ -1,0 +1,3 @@
+termout 'niiiiiiiiiiiiii'|
+delay 10|
+termout 'iiiiikkkkllllllllllllllllllll'|

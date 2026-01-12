@@ -1,0 +1,5 @@
+while|
+> if gk 'a'|
+> > termout 'a'|
+> else|
+> > termout 'not_a'|

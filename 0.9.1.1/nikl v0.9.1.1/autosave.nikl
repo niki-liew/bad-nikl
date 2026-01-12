@@ -1,0 +1,71 @@
+/nikdanver/
+10
+init x = 0|init y = 0|
+20
+init w = 10|init h = 10|
+30
+init char = '@'|init air = '.'|
+1000
+initf ui()|
+1010
+>> init ui = termin|
+1020
+>> if ui=='w'|
+1030
+>> >> ret [x,y-1]|
+1040
+>> if ui=='s'|
+1060
+>> if ui=='a'|
+1070
+>> >> ret [x-1,y]|
+1050
+>> >> ret [x,y+1]|
+1080
+>> if ui=='d'|
+1090
+>> >> ret [x+1,y]|
+2000
+initf draw()|
+2020
+>> while|
+2030
+>> >> if pointerY>=h|
+2040
+>> >> >> out|
+2050
+>> >> if pointerX>=w|
+2060
+>> >> >> init pointerX = 0|
+2070
+>> >> >> init pointerY += 1|
+2080
+>> >> if pointerX<w|
+2090
+>> >> >> if pointerX==x|
+2100
+>> >> >> >> if pointerY==y|
+2110
+>> >> >> >> >> termout char,end=''|
+2120
+>> >> >> if pointerX!=x|
+2130
+>> >> >> >> if pointerY!=y|
+2140
+>> >> >> >> >> termout air,end=''|
+2150
+>> >> >> init incx()|
+500
+initf incx(x)|
+510
+>> init x += 1|
+3000
+while|
+3010
+>> cls|
+2010
+>> init pointerX = 0|>> init pointerY = 0|
+3030
+>> init ui()|
+3020
+>> init draw()|

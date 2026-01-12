@@ -1,0 +1,3 @@
+init bruh = 0|
+initf func|
+> ret 9|

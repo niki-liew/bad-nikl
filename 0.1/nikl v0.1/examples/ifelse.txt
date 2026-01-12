@@ -1,0 +1,19 @@
+init random_dollop = 90|
+
+if random_dollop==0|
+> termout '?????'|
+else|
+> termout '??????????'|
+
+<> and|
+
+init a = 90|
+init b = 90|
+
+if a==90|
+> if b==90|
+> > termout 'ah_yes_a_and_b_are_both_90'|
+
+<> or|
+
+<> bro_why_am_i_doing_this_for_you|

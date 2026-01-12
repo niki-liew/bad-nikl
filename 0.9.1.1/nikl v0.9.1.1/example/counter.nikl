@@ -1,0 +1,19 @@
+/nikdanver/
+10
+<> counter example by the one and only|
+20
+init count = 0|
+30
+while|
+40
+>> delay 0.5|
+50
+>> init count += 1|
+60
+>> termout count|
+70
+>> if count>=10|
+80
+>> >> out|
+90
+termde|

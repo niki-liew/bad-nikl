@@ -1,0 +1,8 @@
+init int = 69|
+init bruh = 420|
+init name = 'joviah'|
+init numberOfPeopleWhoGiveAShit= 0|
+init immaChangeThis = 0|
+init array = [1, 3, 5, 'bruh', [2, 3, 4, 5, 'dam']]
+
+init immaChangeThis += 1|

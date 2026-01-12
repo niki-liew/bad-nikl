@@ -1,0 +1,3 @@
+initf whos_a_good_boy|
+> termout 'die'|
+> ret 69|

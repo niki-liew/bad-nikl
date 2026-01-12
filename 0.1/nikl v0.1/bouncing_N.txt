@@ -1,0 +1,23 @@
+init char = 'N'|
+init x = 0|
+init y = 0|
+init w = 20|
+init h = 10|
+
+initf colls|
+> while|
+> > if x<0|
+> > > init x += 1
+> > > out
+> > if x>w|
+> > > init x -=1
+> > > out
+> > if y<0|
+> > > init y += 1
+> > > out
+> > if y>h|
+> > > init y -= 1
+> > > out
+
+initf draw|
+> termout|
